@@ -37,5 +37,5 @@ I'm passionate about Software Quality Assurance, identifying defects, and delive
 - API Testing Projects
 
 ### 📫 Connect With Me
-- LinkedIn: [Your LinkedIn URL]((https://github.com/AdityaParkar25))
+- LinkedIn: https://github.com/AdityaParkar25
 - Email: adityaparkar259@gmail.com
